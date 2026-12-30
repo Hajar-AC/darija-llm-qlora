@@ -1,0 +1,56 @@
+{
+  "perplexity": 14.63,
+  "global": {
+    "n": 200,
+    "chrF": 15.07,
+    "BLEU": 2.41
+  },
+  "arabic_script_ratio": 0.862,
+  "by_direction": {
+    "ar_dr": {
+      "n": 4,
+      "chrF": 6.1,
+      "BLEU": 0.0
+    },
+    "dr_ar": {
+      "n": 6,
+      "chrF": 3.9,
+      "BLEU": 0.3
+    },
+    "dr_en": {
+      "n": 10,
+      "chrF": 39.53,
+      "BLEU": 5.67
+    },
+    "dr_fr": {
+      "n": 6,
+      "chrF": 23.25,
+      "BLEU": 2.42
+    },
+    "dr_msa": {
+      "n": 10,
+      "chrF": 16.45,
+      "BLEU": 0.28
+    },
+    "en_dr": {
+      "n": 9,
+      "chrF": 28.51,
+      "BLEU": 1.67
+    },
+    "fr_dr": {
+      "n": 5,
+      "chrF": 24.74,
+      "BLEU": 1.66
+    },
+    "inconnu": {
+      "n": 140,
+      "chrF": 13.49,
+      "BLEU": 2.44
+    },
+    "msa_dr": {
+      "n": 10,
+      "chrF": 19.68,
+      "BLEU": 1.25
+    }
+  }
+}

@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+data/
+outputs/
+results/human_eval_key.json
+results/*_outputs.json
+results/human_eval.csv

@@ -1,0 +1,8 @@
+# torch s'installe à part (version CUDA), voir README
+transformers==5.27.1
+peft==0.22.0
+datasets==5.2.0
+accelerate==1.16.0
+bitsandbytes==0.51.0
+sacrebleu==2.6.0
+gradio==6.34.0
